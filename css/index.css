@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Borel&display=swap');
+/* .main{
+    margin-top: 100px;
+    text-align: center;
+} */
+/* .logo-img{
+    display: block;
+    width: 272px;
+    margin-left: auto;
+    margin-top: 0;
+    margin-right: auto;
+} */
+/* .search-input{
+    display:block;
+    width:400px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 24px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border: 1px solid #cfd9de;
+    border-radius:24px;
+    
+}  */
+ /* .red{
+    background: red;
+    height: 100px;
+    /* margin-bottom: 100px; 
+    
+}*/
+ 
+ /*
+ .blue{
+    background: blue;
+    height: 100px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+ }
+ .green{
+    background: rgb(1, 83, 1);
+    height: 100px;
+ } */
+
+/* .btn-class {
+    display: flex;
+    justify-content: center;
+} */
+/* .btn{
+    margin-left: 4px;
+    margin-right: 4px;
+    margin-top: 30px;
+    background: #dfe1e5;
+    border: none;
+    padding-top:8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius:4px;
+    font-size: 14px;
+
+} */
+/* .nav-wrapper {
+    display: flex;
+    justify-content: center;
+}
+.items {
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+} */
+
+body{
+  margin: 20px;
+  font-family: "verdana";
+}
+.avatar{
+    width:150px;
+}
+p:hover{
+    color: #1504ff;
+}
+.card{
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    color: #2b2839;
+    background: #ddebfe;
+    border-bottom: 6px solid #d8cefe;
+
+}
+
+
+h3:hover{
+    color: #049924;
+}
+.border-blue{
+   border: 1px dotted  blue;
+}
+/* article{
+    text-align: center;
+    color: #5f6368;
+    font-family: "Borel";
+    font-size: 14px;
+} */
+/* h1{
+    color: rgb(40, 165, 61);
+} */
